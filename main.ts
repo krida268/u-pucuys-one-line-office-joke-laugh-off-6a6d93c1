@@ -1,12 +1,12 @@
-// One-Line Office Joke Laugh-Off — make.fun entry.
-// Writes one office joke (1-200 chars) to /output/entry.txt: the AI
-// notetaker transcribed the meeting flawlessly, which only proves in
-// writing that nothing was decided. Fresh 2026 twist, punchline last.
+// One-Line Office Joke Laugh-Off — make.fun entry (revised after round 1).
+// Writes one office joke (1-200 chars) to /output/entry.txt: the hybrid
+// commute absurdity — forty minutes to the office to video-call people
+// twenty feet away. Fresh mechanism, punchline last.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "Our AI notetaker transcribed the meeting perfectly, so now we have a permanent record of deciding nothing.";
+  "I commute forty minutes to the office to join video calls with people sitting twenty feet away.";
 
 // Gate guard: the sealed scorer accepts 1-200 UTF-8 characters.
 const chars = [...entry].length;
